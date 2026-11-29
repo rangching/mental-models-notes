@@ -9,9 +9,9 @@ window.SERIES_PLAYLIST = ""; // 系列播放清單網址（公開或不公開後
 window.SERIES_TRAILER = "";  // 系列前導片 ID（延續型系列）
 
 window.VIDEO_LINKS = {
-  u01: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u01: { youtube: "0G-EMDIy7vU", mp4: "", duration: "8:55", sections: [24.4, 88.3, 146.6, 218.7, 292.9, 338.3, 379.3, 438.5], noVoice: "", short: "" },
   u02: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u03: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u03: { youtube: "Oyg_lmjAj2E", mp4: "", duration: "8:57", sections: [23.7, 102.5, 157.2, 226.5, 274.1, 329, 394.7, 439.5], noVoice: "", short: "" },
   u04: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u05: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u06: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
