@@ -5,7 +5,7 @@
 //  noVoice ：無旁白版 ID          mp4    ：自架 MP4（沒有 YouTube 時才用）
 // ============================================================
 
-window.SERIES_PLAYLIST = ""; // 系列播放清單網址（公開或不公開後才填）
+window.SERIES_PLAYLIST = "https://www.youtube.com/playlist?list=PLMjWN5hFKkNE"; // 系列播放清單網址（公開或不公開後才填）
 window.SERIES_TRAILER = "";  // 系列前導片 ID（延續型系列）
 
 window.VIDEO_LINKS = {
@@ -16,7 +16,7 @@ window.VIDEO_LINKS = {
   u05: { youtube: "1Cs_08vTi6M", mp4: "", duration: "", sections: [0, 13, 24.1, 104.5, 164.3, 239.8, 291.5, 353.4, 405.1, 447.4], noVoice: "", short: "" },
   u06: { youtube: "AgT1y5rQFOQ", mp4: "", duration: "", sections: [0, 13, 25.3, 100.7, 148, 219.8, 281.9, 342.2, 395, 438.4], noVoice: "", short: "" },
   u07: { youtube: "jy2LTeA8vww", mp4: "", duration: "", sections: [0, 13, 23.5, 100.2, 144.5, 219.1, 270.5, 326.4, 393.4, 429.8], noVoice: "", short: "" },
-  u08: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u08: { youtube: "28R1O1Pz38I", mp4: "", duration: "8:53", sections: [0, 13, 24.1, 92.5, 170.1, 219.2, 275.8, 345.1, 394.6, 438.2], noVoice: "", short: "" },
   u09: { youtube: "aOgTiIwtPfo", mp4: "", duration: "", sections: [0, 13, 24.7, 95.7, 157.5, 203.1, 264.6, 348.9, 396.5, 440.5], noVoice: "", short: "" },
   u10: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u11: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
